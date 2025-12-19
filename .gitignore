@@ -1,0 +1,10 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Mac
+.DS_Store
+
+# Data (Optional: keep summary, ignore large raw dumps if generated again)
+# results/raw_ttft.json
